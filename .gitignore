@@ -1,5 +1,12 @@
 venv/
 __pycache__/
 *.pyc
-trained_models/
+
 .env
+
+datasets/
+runs/
+trained_models/
+
+uploads/
+processed/
